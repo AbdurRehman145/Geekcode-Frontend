@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* index.css */
+.custom-flow .react-flow__pane {
+  cursor: move !important;
+}
+
+.custom-flow .react-flow__pane.react-flow__pane-dragging {
+  cursor: move !important;
+}
